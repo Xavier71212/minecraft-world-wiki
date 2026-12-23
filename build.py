@@ -109,6 +109,11 @@ CATEGORY_CLASS = {
     "歷史": "cat-history",
     "典籍": "cat-history",
     "人物": "cat-history",
+    "經濟": "cat-org",
+    "國際關係": "cat-org",
+    "地理": "cat-region",
+    "文化": "cat-history",
+    "科學與技術": "cat-history",
 }
 
 BULLET_RE = re.compile(r"^\s*[•●・‧▪◦]\s*")
