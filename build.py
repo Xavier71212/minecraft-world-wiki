@@ -881,7 +881,7 @@ def main():
     OUT.mkdir()
     shutil.copytree(STATIC, OUT / "static")
     (OUT / ".nojekyll").write_text("")
-    if (ROOT / "news").exists():  # 卡諾報導公司新聞網站（靜態檔案，原樣複製）
+    if (ROOT / "news").exists():  # 舊新聞網址，跳轉到 canal-reporting-company
         shutil.copytree(ROOT / "news", OUT / "news")
 
     entries, existing = collect()
